@@ -86,7 +86,11 @@
 .referral-card h2{font-size:clamp(30px,4vw,44px);margin:15px 0}
 .referral-card p{max-width:680px;color:#e8dedd;font-size:15px;line-height:1.8;margin:0 0 24px}
 @media(max-width:560px){.pricing-grid,.discount-grid{grid-template-columns:1fr}.price-card,.discount-card,.referral-card{padding:25px}}
-
+.hero h1 {
+    white-space: nowrap;
+    max-width: none;
+    font-size: clamp(32px, 5.5vw, 76px);
+}
 </style>
 </head>
 <body>
@@ -106,7 +110,7 @@
 <section class="page active" id="home">
 <div class="hero"><div class="container hero-grid">
 <div class="eyebrow">Locally grounded. Regionally focused.</div>
-<h1>Go beyond understanding. <span class="serif">Master your subjects.</span></h1>
+<h1>Go beyond understanding.<br> <span class="serif">Master your subjects.</span></h1>
 <p class="lead">Specialist tutoring in HSC and VCE Mathematics and Sciences, alongside UCAT preparation. Build genuine subject understanding, sharpen examination technique and approach challenging questions with confidence.</p>
 <div class="hero-actions"><a class="btn" href="#" onclick="showPage('contact');return false">Book a free consultation <span>↗</span></a><a class="btn outline" href="#" onclick="showPage('subjects');return false">Explore subjects</a></div>
 <p class="hero-guarantee">No commitment. <span>Full refund of your first lesson if you’re not satisfied.</span></p>
