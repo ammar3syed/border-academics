@@ -36,22 +36,22 @@
 <img alt="Border Academics logo" src="/assets/border-academics-logo-dark-transparent-bg.png"/>
 <span><span class="brand-name">BORDER ACADEMICS</span><span class="brand-sub">Learn local</span></span>
 </a>
-<nav class="navlinks"><a href="/">Home</a><a href="/about/">About</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a class="nav-cta active" href="/contact/">Enquire now <span aria-hidden="true">↗</span></a></nav>
+<nav class="navlinks"><a href="/">Home</a><a href="/about/">About</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a class="nav-cta active" href="/contact/">Book a free consultation <span aria-hidden="true">↗</span></a></nav>
 <button aria-label="Open navigation" class="mobile-toggle" onclick="toggleMenu()">☰</button>
 </div>
-<div class="mobile-menu" id="mobileMenu"><a href="/">Home</a><a href="/about/">About</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a class="mobile-enquire active" href="/contact/">Enquire now ↗</a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home</a><a href="/about/">About</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a class="mobile-enquire active" href="/contact/">Book a free consultation ↗</a></div>
 </header>
 <main>
 <section class="page active" id="contact">
-<div class="page-hero c-dome"><div class="container"><div class="eyebrow">Get in touch</div><h1>Start with a <span class="serif">conversation.</span></h1><p>Tell us where the student is at and where they want to get to, whether that’s firmer foundations, a jump in marks or a plan for the HSC or UCAT. A free consultation is the quickest way to work out what to focus on first. Prefer to write? Use the enquiry form below.</p></div></div>
+<div class="page-hero c-dome"><div class="container"><div class="eyebrow">Book tutoring in Albury-Wodonga</div><h1>Start with a <span class="serif">conversation.</span></h1><p>Tell us where the student is at and where they want to get to, whether that’s firmer foundations, a jump in marks or a plan for the HSC or UCAT. A free consultation is the quickest way to work out what to focus on first. Prefer to write? Use the enquiry form below.</p></div></div>
 <div class="photo-banner contact-photo-banner" style="background-image:linear-gradient(90deg,rgba(36,29,29,.78),rgba(36,29,29,.18)),url('/assets/monument-hill-albury.webp')"><div class="container"><div class="photo-banner-copy"><span>ALBURY-WODONGA &amp; ONLINE</span><h2>Local support. <em>Flexible learning.</em></h2></div></div></div>
 <div class="section"><div class="container">
 <div class="booking-section" style="max-width:900px;margin:0 auto">
 <div class="eyebrow">First step · Recommended</div>
 <h2 style="margin:16px 0 12px">Book a free consultation.</h2>
-<p style="max-width:680px;color:var(--muted);font-size:14px;line-height:1.85">A relaxed first chat with no obligation. We’ll talk through the student’s year level, subjects and goals, and which lesson format would suit them best. Parents and students are both welcome to book.</p>
+<p style="max-width:680px;color:var(--muted);font-size:14px;line-height:1.85">This is a consultation, not a lesson. It’s a free, no-obligation call to talk about tutoring: the student’s year level, subjects and goals, and which lesson format would suit them best. Parents and students are both welcome to book, and there’s nothing to prepare.</p>
 <div class="form-card" style="margin-top:25px">
-<h3 style="margin-bottom:18px">Book a free consultation — we’ll do the rest.</h3>
+<h3 style="margin-bottom:18px">Choose a time for your free consultation call.</h3>
 <div style="width:100%;height:720px;overflow:auto" id="my-cal-inline-consultation"></div>
 <script type="text/javascript">
 (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
@@ -79,9 +79,12 @@ Cal.ns.consultation("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#6b1d2a"},"d
 <p style="font-size:14px"><b>Location</b><br/>Albury-Wodonga, NSW / Victoria</p>
 </div>
 <div class="form-card">
-<h3 style="margin-bottom:18px">Send an enquiry</h3>
+<h3 id="enquiryHeading" style="margin-bottom:18px">Send an enquiry</h3>
 <form id="enquiryForm" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="68ffeacc-a0eb-463b-a8be-c3b650d20e17">
+<input type="hidden" name="subject" value="New enquiry from the Border Academics website">
+<input type="hidden" name="from_name" value="Border Academics website">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
 <div class="form-grid">
 <div class="field full"><label for="enquiry-name">Name</label><input id="enquiry-name" type="text" name="name" autocomplete="name" required></div>
 <div class="field full"><label for="enquiry-email">Email</label><input id="enquiry-email" type="email" name="email" autocomplete="email" required></div>
@@ -93,17 +96,32 @@ Cal.ns.consultation("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#6b1d2a"},"d
 <div class="field full"><button class="btn" type="submit">Submit enquiry ↗</button></div>
 </div>
 </form>
+<p class="form-error" id="enquiryError" role="alert" hidden>Sorry, something went wrong sending that. Please try again, or email <a href="mailto:ammar3syed@gmail.com">ammar3syed@gmail.com</a> or call <a href="tel:+61427513774">0427 513 774</a>.</p>
+<div class="form-success" id="enquiryDone" tabindex="-1" role="status" hidden><h3>Thanks, your enquiry has been sent.</h3><p>We’ll get back to you soon to find a time for a call. If it’s urgent, you can call 0427 513 774.</p><a class="btn" href="/">Back to home</a></div>
 </div>
 </div></div></section>
 </main>
 <footer class="footer curve c-sweepR"><div class="container"><div class="footer-grid">
 <div><a class="brand" href="/"><img alt="Border Academics logo" src="/assets/border-academics-logo-light-transparent-bg.png"/><span><span class="brand-name" style="color:#f7f2e9">BORDER ACADEMICS</span><span class="brand-sub" style="color:#bfb4ad">Learn local</span></span></a><p style="max-width:330px;margin-top:20px">Specialist tutoring in HSC and VCE Mathematics and Sciences, plus UCAT preparation. Based in Albury-Wodonga, with in-person and online tutoring available locally and Australia-wide.</p></div>
-<div><h4>Explore</h4><div class="footer-links"><a href="/">Home</a><a href="/about/">About Ammar</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact / Enquire</a></div></div>
-<div><h4>Get in touch</h4><div class="footer-links"><a href="tel:+61427513774">0427 513 774</a><a href="mailto:ammar3syed@gmail.com">ammar3syed@gmail.com</a><a href="/contact/">Book a call / enquire</a></div></div>
+<div><h4>Explore</h4><div class="footer-links"><a href="/">Home</a><a href="/about/">About Ammar</a><a href="/subjects/">Subjects</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact</a></div></div>
+<div><h4>Get in touch</h4><div class="footer-links"><a href="tel:+61427513774">0427 513 774</a><a href="mailto:ammar3syed@gmail.com">ammar3syed@gmail.com</a><a href="/contact/">Book a free consultation</a></div></div>
 </div><div class="copyright">© 2026 Border Academics. All rights reserved. <span class="footer-abn">ABN: 74943153223</span><span style="float:right">Albury-Wodonga · Online locally and Australia-wide</span></div></div>
 </footer>
 <script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}</script>
 <script>
-(function(){var f=document.getElementById('enquiryForm');if(!f)return;var boxes=[].slice.call(f.querySelectorAll('.check input'));function sync(){var any=boxes.some(function(b){return b.checked});boxes.forEach(function(b){b.required=!any})}boxes.forEach(function(b){b.addEventListener('change',sync)});sync();f.addEventListener('submit',function(){document.getElementById('enquiry-subjects-value').value=boxes.filter(function(b){return b.checked}).map(function(b){return b.value}).join(', ')})})();
+(function(){var f=document.getElementById('enquiryForm');if(!f)return;
+var boxes=[].slice.call(f.querySelectorAll('.check input'));
+function sync(){var any=boxes.some(function(b){return b.checked});boxes.forEach(function(b){b.required=!any})}
+boxes.forEach(function(b){b.addEventListener('change',sync)});sync();
+var btn=f.querySelector('button[type=submit]'),err=document.getElementById('enquiryError'),done=document.getElementById('enquiryDone'),head=document.getElementById('enquiryHeading');
+f.addEventListener('submit',function(e){
+document.getElementById('enquiry-subjects-value').value=boxes.filter(function(b){return b.checked}).map(function(b){return b.value}).join(', ');
+if(!window.fetch||!window.FormData)return;
+e.preventDefault();err.hidden=true;btn.disabled=true;var label=btn.innerHTML;btn.textContent='Sending…';
+fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+.then(function(r){return r.json().then(function(d){return r.ok&&d.success})})
+.then(function(ok){if(!ok)throw new Error('failed');f.hidden=true;head.hidden=true;done.hidden=false;done.focus()})
+.catch(function(){err.hidden=false;btn.disabled=false;btn.innerHTML=label});
+});})();
 </script>
 </body></html>
