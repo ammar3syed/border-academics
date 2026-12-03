@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://borderacademics.com.au/</loc></url>
-  <url><loc>https://borderacademics.com.au/about/</loc></url>
-  <url><loc>https://borderacademics.com.au/subjects/</loc></url>
-  <url><loc>https://borderacademics.com.au/pricing/</loc></url>
-  <url><loc>https://borderacademics.com.au/contact/</loc></url>
+  <url><loc>https://borderacademics.com.au/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/about/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/hsc-maths/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/hsc-chemistry/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/hsc-physics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/ucat/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/vce/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/subjects/k-10/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/pricing/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://borderacademics.com.au/contact/</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
