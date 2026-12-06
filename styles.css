@@ -372,3 +372,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.btn:focus-visible,
 .areas-list li{background:var(--paper);border:1px solid #d8c7c5;border-radius:999px;color:var(--maroon);font-size:13px;font-weight:600;padding:8px 16px}
 .areas .areas-note{margin-top:22px;font-size:13px}
 .areas-note strong{color:var(--maroon)}
+
+/* spacing tidy-up after removing small labels above headings */
+.subject-card h3,.discount-card h3{margin-top:0}
+.tutor-name{margin-top:0}
+.areas h2,.local-banner-copy h2{margin-top:0}
+.referral-card h2{margin-top:0}
+.page-hero h1{margin-bottom:0}
