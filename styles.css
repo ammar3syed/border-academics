@@ -379,3 +379,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.btn:focus-visible,
 .areas h2,.local-banner-copy h2{margin-top:0}
 .referral-card h2{margin-top:0}
 .page-hero h1{margin-bottom:0}
+
+/* photo banners: full width, tucked under the curved foot of the maroon hero (no cream gap) */
+.page-hero.has-photo::after{display:none}
+.photo-banner{max-width:none;margin:calc(var(--c) * -1) 0 0;padding-top:var(--c);box-sizing:border-box;min-height:calc(200px + var(--c));position:relative;z-index:2}
+.c-sweepR.has-photo + .photo-banner{border-radius:0 100% 0 0 / 0 var(--c) 0 0}
+.c-sweepL.has-photo + .photo-banner{border-radius:100% 0 0 0 / var(--c) 0 0 0}
+.c-dome.has-photo + .photo-banner{border-radius:50% 50% 0 0 / var(--c) var(--c) 0 0}
+.c-hillR.has-photo + .photo-banner{border-radius:72% 28% 0 0 / var(--c) var(--c) 0 0}
+.c-hillL.has-photo + .photo-banner{border-radius:30% 70% 0 0 / var(--c) var(--c) 0 0}
+/* home: format cards level, with the consultation links lined up along the bottom */
+.formats .format.dark{transform:none}
+.format{display:flex;flex-direction:column;align-items:flex-start}
+.format p{margin:0 0 18px}
+.format .text-link{margin-top:auto}
+.photo-banner>.container{width:100%}
