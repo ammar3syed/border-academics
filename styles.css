@@ -394,3 +394,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.btn:focus-visible,
 .format p{margin:0 0 18px}
 .format .text-link{margin-top:auto}
 .photo-banner>.container{width:100%}
+
+/* photo banners: curved bottoms too (same curve family as the hero above) */
+.photo-banner::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:calc(var(--c) + 1px);background:var(--cream);border-radius:var(--shape,50% 50% 0 0 / 100% 100% 0 0);pointer-events:none}
+.photo-banner{padding-bottom:var(--c);min-height:calc(130px + var(--c) * 2)}
+.c-sweepR.has-photo + .photo-banner{--shape:0 100% 0 0 / 0 100% 0 0}
+.c-sweepL.has-photo + .photo-banner{--shape:100% 0 0 0 / 100% 0 0 0}
+.c-dome.has-photo + .photo-banner{--shape:50% 50% 0 0 / 100% 100% 0 0}
+.c-hillR.has-photo + .photo-banner{--shape:72% 28% 0 0 / 100% 100% 0 0}
+.c-hillL.has-photo + .photo-banner{--shape:30% 70% 0 0 / 100% 100% 0 0}
+
+/* home: full-width "Rooted in the Border region" banner with curved top and bottom */
+.local-photo{position:relative;z-index:2;margin-top:calc(var(--c) * -1);padding:var(--c) 0;min-height:calc(200px + var(--c) * 2);display:flex;align-items:center;box-sizing:border-box;background-size:cover;background-position:center 48%;border-radius:30% 70% 0 0 / var(--c) var(--c) 0 0}
+.local-photo>.container{width:100%}
+.local-photo::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:calc(var(--c) + 1px);background:var(--cream);border-radius:72% 28% 0 0 / 100% 100% 0 0;pointer-events:none}
+.local-photo .local-banner-copy{padding:20px 0}
+.local-areas{padding-top:40px}
+.local-areas .areas{margin:0 auto}
